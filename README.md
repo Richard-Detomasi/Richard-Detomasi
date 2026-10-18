@@ -35,18 +35,18 @@ Here are my repo´s with the principals projects where I´m working on
 
 [*geouy*](https://github.com/RichDeto/geouy)  (Since 2020) 
 
-<img align="left" src="https://github.com/RichDeto/geouy/blob/ec319cf6e9a2972e4215ad415b28aeb763b21c70/man/figures/geouy_logo_b.png" alt="logo" width="60">
+<img align="left" src="https://github.com/Richard-Detomasi/geouy/blob/ec319cf6e9a2972e4215ad415b28aeb763b21c70/man/figures/geouy_logo_b.png" alt="logo" width="60">
 
-![/github/last-commit](https://img.shields.io/github/last-commit/RichDeto/geouy)
+![/github/last-commit](https://img.shields.io/github/last-commit/Richard-Detomasi/geouy)
 [![CRAN/METACRAN Version](https://www.r-pkg.org/badges/version/geouy)](https://CRAN.R-project.org/package=geouy)
 [![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
-[![R build status](https://github.com/RichDeto/geouy/workflows/R-CMD-check/badge.svg)](https://github.com/RichDeto/geouy/actions)
-[![AppVeyor build status](https://ci.appveyor.com/api/projects/status/github/RichDeto/geouy?branch=master&svg=true)](https://ci.appveyor.com/project/RichDeto/geouy)
+[![R build status](https://github.com/Richard-Detomasi/geouy/workflows/R-CMD-check/badge.svg)](https://github.com/Richard-Detomasi/geouy/actions)
+[![AppVeyor build status](https://ci.appveyor.com/api/projects/status/github/Richard-Detomasi/geouy?branch=master&svg=true)](https://ci.appveyor.com/project/Richard-Detomasi/geouy)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
-<!--[![Codecov test coverage](https://codecov.io/gh/RichDeto/geouy/branch/master/graph/badge.svg)](https://codecov.io/gh/RichDeto/geouy?branch=master)-->
+<!--[![Codecov test coverage](https://codecov.io/gh/Richard-Detomasi/geouy/branch/master/graph/badge.svg)](https://codecov.io/gh/Richard-Detomasi/geouy?branch=master)-->
 [![CRAN/METACRAN Total downloads](https://cranlogs.r-pkg.org/badges/grand-total/geouy?color=blue)](https://CRAN.R-project.org/package=geouy) 
 [![CRAN/METACRAN downloads per month](https://cranlogs.r-pkg.org/badges/geouy?color=blue)](https://CRAN.R-project.org/package=geouy)
-![stars](https://img.shields.io/github/stars/RichDeto/geouy.svg)
+![stars](https://img.shields.io/github/stars/Richard-Detomasi/geouy.svg)
 [![DOI](https://zenodo.org/badge/229800365.svg)](https://zenodo.org/badge/latestdoi/229800365)
 
 - An R package that allows users to easily access official spatial data sets of Uruguay. The package includes a wide range of geospatial datasets as simple features (sf), available at various geographic scales and for various years with harmonized attributes and projection.
